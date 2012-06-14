@@ -1,4 +1,7 @@
 ## Install and initialize a virtual python environment
+
+`sudo pip install virtualenv`
+
 ➜  ~  sudo pip install virtualenv
 
 ➜  ~  sudo pip install virtualenvwrapper
@@ -11,4 +14,3 @@
 ➜  ~  cd onlineweb4
 
 ➜  ~  pip install -r requirements.txt
-
