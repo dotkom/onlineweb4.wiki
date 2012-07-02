@@ -11,7 +11,7 @@ source /usr/local/bin/virtualenvwrapper.sh
 
 `source ~/.zshrc`
 
-mkvirtualenv onlineweb4
+`mkvirtualenv onlineweb4`
 
 
 
