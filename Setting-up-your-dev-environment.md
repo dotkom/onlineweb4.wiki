@@ -5,8 +5,8 @@
 `sudo pip install virtualenvwrapper`
 
 ### Add the following to your shell config file
-export WORKON_HOME=~/.environments
-source /usr/local/bin/virtualenvwrapper.sh
+`export WORKON_HOME=~/.environments`
+`source /usr/local/bin/virtualenvwrapper.sh`
 
 `mkvirtualenv onlineweb4`
 
@@ -16,4 +16,3 @@ source /usr/local/bin/virtualenvwrapper.sh
 `cd onlineweb4`
 
 `pip install -r requirements.txt`
-
