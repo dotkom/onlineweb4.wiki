@@ -1,10 +1,10 @@
-### Install and initialize a virtual python environment
+#### Install and initialize a virtual python environment
 
 `sudo pip install virtualenv`
 
 `sudo pip install virtualenvwrapper`
 
-### Add the following to your bashrc/zshrc file
+#### Add the following to your bashrc/zshrc file
 export WORKON_HOME=~/.environments
 
 source /usr/local/bin/virtualenvwrapper.sh
@@ -15,7 +15,7 @@ source /usr/local/bin/virtualenvwrapper.sh
 
 
 
-### Clone the Onlineweb4 repo at a location of your choosing
+#### Clone the Onlineweb4 repo at a location of your choosing
 `git clone git@github.com:dotKom/onlineweb4.git`
 
 `cd onlineweb4`
@@ -23,4 +23,5 @@ source /usr/local/bin/virtualenvwrapper.sh
 `pip install -r requirements.txt`
 
 Run tests
+
 `nosetests tests/`
