@@ -7,9 +7,13 @@
 ### Add the following to your bashrc/zshrc file
 `export WORKON_HOME=~/.environments`
 
-`source /usr/local/bin/virtualenvwrapper.sh`
+source /usr/local/bin/virtualenvwrapper.sh
 
-`mkvirtualenv onlineweb4`
+`source ~/.zshrc`
+
+mkvirtualenv onlineweb4
+
+
 
 ### Clone the Onlineweb4 repo at a location of your choosing
 `git clone git@github.com:dotKom/onlineweb4.git`
