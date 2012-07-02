@@ -21,3 +21,6 @@ source /usr/local/bin/virtualenvwrapper.sh
 `cd onlineweb4`
 
 `pip install -r requirements.txt`
+
+Run tests
+`nosetests tests/`
