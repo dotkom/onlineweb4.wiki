@@ -5,9 +5,9 @@
 `sudo pip install virtualenvwrapper`
 
 #### Add the following to your bashrc/zshrc file
-export WORKON_HOME=~/.environments
+`export WORKON_HOME=~/.environments`
 
-source /usr/local/bin/virtualenvwrapper.sh
+`source /usr/local/bin/virtualenvwrapper.sh`
 
 `source ~/.zshrc`
 
