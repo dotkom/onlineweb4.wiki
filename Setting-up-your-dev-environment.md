@@ -4,9 +4,9 @@
 
 #### Install and initialize a virtual python environment
 
-`sudo pip install virtualenv`
+`sudo pip install virtualenv` || `sudo apt-get install python-virtualenv`
 
-`sudo pip install virtualenvwrapper`
+`sudo pip install virtualenvwrapper` || `sudo apt-get install virtualenvwrapper`
 
 #### Add the following to your bashrc/zshrc file
 `export WORKON_HOME=~/.environments`
