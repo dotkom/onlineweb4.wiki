@@ -1,3 +1,7 @@
+#### Install python-setuptools
+
+`sudo apt-get install python-setuptools`
+
 #### Install and initialize a virtual python environment
 
 `easy_install pip`
