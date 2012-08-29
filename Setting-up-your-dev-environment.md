@@ -4,8 +4,6 @@
 
 #### Install and initialize a virtual python environment
 
-`easy_install pip`
-
 `sudo pip install virtualenv`
 
 `sudo pip install virtualenvwrapper`
