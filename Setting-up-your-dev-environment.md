@@ -15,6 +15,8 @@
 
 > You might need to specify the python binary, and virtualenv's path might also be different. On ArchLinux I had to do the following:
 
+> `export WORKON_HOME=~/.environments`
+
 > `export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python2`
 
 > `source /usr/bin/virtualenvwrapper.sh`
