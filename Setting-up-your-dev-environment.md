@@ -13,7 +13,7 @@
 
 `source /usr/local/bin/virtualenvwrapper.sh`
 
-`source ~/.zshrc`
+`source ~/.zshrc` || `source ~/.bashrc`
 
 `mkvirtualenv onlineweb4`
 
