@@ -13,11 +13,11 @@
 
 `source /usr/local/bin/virtualenvwrapper.sh`
 
-#### Source your shell's configuration file ####
+#### Source your shell's configuration file
 
 `source ~/.zshrc` || `source ~/.bashrc`
 
-#### Continune in shell ... ####
+#### Continune in shell ...
 
 `mkvirtualenv onlineweb4`
 
