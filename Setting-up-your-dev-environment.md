@@ -13,6 +13,12 @@
 
 `source /usr/local/bin/virtualenvwrapper.sh`
 
+> You might need to specify the python binary, and virtualenv's path might also be different. On ArchLinux I had to do the following:
+
+> `export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python2`
+
+> `source /usr/bin/virtualenvwrapper.sh`
+
 #### Source your shell's configuration file
 
 `source ~/.zshrc` || `source ~/.bashrc`
@@ -20,12 +26,6 @@
 #### Continune in shell ...
 
 `mkvirtualenv onlineweb4`
-
-You might need to specify the python binary, and virtualenv's path might also be different. On ArchLinux I had to do the following:
-
-`export VIRTUALENVWRAPPER_PYTHON=/usr/bin/python2`
-
-`source /usr/bin/virtualenvwrapper.sh`
 
 #### Clone the Onlineweb4 repo at a location of your choosing
 `git clone git@github.com:dotKom/onlineweb4.git`
