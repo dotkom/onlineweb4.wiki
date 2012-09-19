@@ -13,7 +13,7 @@
 
 `source /usr/local/bin/virtualenvwrapper.sh`
 
-> You might need to specify the python binary, and virtualenv's path might also be different. On ArchLinux I had to do the following:
+> You might need to specify the python binary, and virtualenv's path might also be different. On ArchLinux I had to add the following:
 
 > `export WORKON_HOME=~/.environments`
 
