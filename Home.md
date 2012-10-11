@@ -3,18 +3,18 @@ Welcome to the onlineweb4 wiki!
 ## Utvikling
 
 * [Oppsett av utviklingsmiljø](wiki/Setting-up-your-dev-environment)
-* [Konvensjoner og Workflow](Diverse---Konvensjoner-og-Workflow)
+* [Konvensjoner og Workflow](wiki/Diverse---Konvensjoner-og-Workflow)
 
 ## Diverse
 
-* [Konvensjoner og Workflow](Diverse---Konvensjoner-og-Workflow)
-* [Brainstorming](Diverse---Brainstorming)
-* [Spesifikasjonsdiskusjon](Diverse---Spec.-diskusjon)
-* [Ideer for fremtiden](Diverse---Id%C3%A9er-for-fremtiden)
+* [Konvensjoner og Workflow](wiki/Diverse---Konvensjoner-og-Workflow)
+* [Brainstorming](wiki/Diverse---Brainstorming)
+* [Spesifikasjonsdiskusjon](wiki/Diverse---Spec.-diskusjon)
+* [Ideer for fremtiden](wiki/Diverse---Id%C3%A9er-for-fremtiden)
 
 ## Administrativt
 
-* [Oppgavefordeling](Oppgavefordeling)
+* [Oppgavefordeling](wiki/Oppgavefordeling)
 
 _Husk at man kan klone wiki-repoet og gjøre endringer utenfor Githubs interface.
 <br/>
