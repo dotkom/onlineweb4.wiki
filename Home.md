@@ -15,3 +15,7 @@ Welcome to the onlineweb4 wiki!
 ## Administrativt
 
 * [Oppgavefordeling](Oppgavefordeling)
+
+_Husk at man kan klone wiki-repoet og gjøre endringer utenfor Githubs interface.
+<br/>
+Dette gjør du med `git clone git@github.com:dotKom/onlineweb4.wiki.git`._
