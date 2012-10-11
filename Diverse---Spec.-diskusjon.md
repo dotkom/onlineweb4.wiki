@@ -3,17 +3,17 @@
 ## Event
 
 * Opprettelse
-** Skal kunne ha typer (Bedrift, sosialt, fag mm)
-** Begrense tilgang på årstrinn, komite mm
-** Påmelding
-*** Gjester
-*** Venteliste
-** Betaling
-*** Kjøpe en løsning f.eks Hoopla Billetter, Eventbrite eller lignende
-** Prikkbelasting
-** Må kunne referere til f.eks Bedriftsprofil
+ * Skal kunne ha typer (Bedrift, sosialt, fag mm)
+ * Begrense tilgang på årstrinn, komite mm
+ * Påmelding
+  * Gjester
+  * Venteliste
+ * Betaling
+  * Kjøpe en løsning f.eks Hoopla Billetter, Eventbrite eller lignende
+ * Prikkbelasting
+ * Må kunne referere til f.eks Bedriftsprofil
 * Frontend
-** Widgets/templatetags
+ * Widgets/templatetags
 
 
 ## Bedriftsprofil
@@ -22,12 +22,12 @@
 ## Artikler
 
 * Opprettelse
-** Tittel, ingress, brødtekst
-** Støtte for multimedia
-** Tags
-*** Tagcloud?
-** Prioritet på artikler, «featured» artikler
-** Moderering
+ * Tittel, ingress, brødtekst
+ * Støtte for multimedia
+ * Tags
+  * Tagcloud?
+ * Prioritet på artikler, «featured» artikler
+ * Moderering
 
 ## Profil
 
