@@ -1,0 +1,17 @@
+Welcome to the onlineweb4 wiki!
+
+## Utvikling
+
+* [Oppsett av utviklingsmiljø](Setting-up-your-dev-environment)
+* [Konvensjoner og Workflow](Diverse---Konvensjoner-og-Workflow)
+
+## Diverse
+
+* [Konvensjoner og Workflow](Diverse---Konvensjoner-og-Workflow)
+* [Brainstorming](Diverse---Brainstorming)
+* [Spesifikasjonsdiskusjon](Diverse---Spec.-diskusjon)
+* [Ideer for fremtiden](Diverse---Id%C3%A9er-for-fremtiden)
+
+## Administrativt
+
+* [Oppgavefordeling](Oppgavefordeling)
