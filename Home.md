@@ -10,7 +10,7 @@ Welcome to the onlineweb4 wiki!
 * [[Konvensjoner og Workflow|Diverse---Konvensjoner-og-Workflow]]
 * [[Brainstorming|Diverse---Brainstorming]]
 * [[Spesifikasjonsdiskusjon|Diverse---Spec.-diskusjon]]
-* [[Ideer for fremtiden|Diverse---Id%C3%A9er-for-fremtiden]]
+* [[Ideer for fremtiden|Diverse---Ideer-for-fremtiden]]
 
 ## Administrativt
 
