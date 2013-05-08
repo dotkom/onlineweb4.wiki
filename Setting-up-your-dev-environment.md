@@ -2,6 +2,9 @@
 
 `sudo apt-get install python-setuptools`
 
+#### Install python-dev
+`sudo apt-get install python-dev`
+
 #### Install and initialize a virtual python environment
 
 `sudo pip install virtualenv` || `sudo apt-get install python-virtualenv`
