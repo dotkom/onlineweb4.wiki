@@ -2,7 +2,9 @@ Welcome to the onlineweb4 wiki!
 
 ## Utvikling
 
-* [[Oppsett av utviklingsmiljø|Setting-up-your-dev-environment]]
+* Oppsett av utviklingsmiljø
+ * [[Vagrant (VM)|Vagrant-(VM)]]
+ * [[Manuell installasjon lokalt|Setting-up-your-dev-environment]]
 * [[Konvensjoner og Workflow|Diverse---Konvensjoner-og-Workflow]]
 * [[OS-Dependencies|OS-Dependencies]]
 
