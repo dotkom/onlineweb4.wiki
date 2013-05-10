@@ -1,7 +1,7 @@
 #### Preparations
 If you are running Windows, or any other OS where `git config --global core.autocrlf true` seems like a good idea - revert it to `git config --global core.autocrlf false` right now. If you are using a decent editor, it can handle UNIX line breaks just fine. If not, get a decent editor.
 
-Having this set to true can potentially cause you to commit the entire project with access modifiers 777.
+Having this set to true can potentially cause you to commit the entire project with access modifiers 777, and we don't want that.
 
 #### Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 Depending on your OS, you may need to put VirtualBox's binary files on your environment path.
