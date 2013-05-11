@@ -1,6 +1,6 @@
 #### What is Vagrant?
 
-Vagrant is a VirtualBox-wrapper, that automatically installs, configures and provides network and sharing access to the virtual machine.
+Vagrant is a VirtualBox-wrapper that automatically installs, configures and provides network and sharing access to the virtual machine.
 
 Stolen from [Why Vagrant?](http://docs.vagrantup.com/v2/why-vagrant/index.html)
 
