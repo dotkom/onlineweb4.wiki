@@ -14,7 +14,7 @@ Having this set to `true` can potentially cause you to commit the entire project
 #### Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 Depending on your OS, you may need to put VirtualBox's binary files on your environment path.
 
-#### Install [Vagrant](http://downloads.vagrantup.com/)
+#### Install [Vagrant](http://vagrantup.com/)
 
 `git clone git@github.com:dotKom/onlineweb4.git`
 
