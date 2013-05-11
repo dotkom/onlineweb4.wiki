@@ -46,3 +46,27 @@ First make sure that the previously mentioned `git config --global core.autocrlf
 #### Installing required python packages for OnlineWeb4
 
 `pip install -r requirements.txt`
+
+
+***
+
+## Things to know about your Vagrant VM
+
+`localhost` on your VM defaults to the loopback-device. You must therefor find your eth0 ip address by typing `ip a`
+
+Run your django-server with `python manage.py runserver <ip>:8000`
+
+* To reach your standard `python manage.py runserver` running on port 8000
+ * Open your browser on `localhost:8000`
+
+All of these commands are run on the _host_ OS in your project directory.
+
+* To start your vm, type `vagrant up`
+* To suspend your vm, type `vagrant suspend`
+* To shut down your vm, type `vagrant halt`
+* To reload your config, type `vagrant reload`
+
+The current config will set up port-forwarding for you. Port 22 is forwarded to 2222, and 8000 to 8000 on your host OS.
+* You can ssh into your machine with:
+ * `vagrant ssh`
+ * ssh vagrant@localhost:2222
