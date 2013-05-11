@@ -90,6 +90,7 @@ The current config will set up port-forwarding for you. Port 22 is forwarded to 
 ## TLDR;
 
 * Host machine:
+ * Edit `git/etc/gitconfig`, replace `autocrlf true` with `autocrlf false`
  * `git config --global core.autocrlf true`
  * Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
  * Install [Vagrant](http://vagrantup.com/)
