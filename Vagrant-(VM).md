@@ -1,7 +1,15 @@
+#### What is Vagrant?
+
+Vagrant is a VirtualBox-wrapper, that automatically installs, configures and provides network and sharing access to the virtual machine.
+
+Stolen from [Why Vagrant?](http://docs.vagrantup.com/v2/why-vagrant/index.html)
+
+> Vagrant will isolate dependencies and their configuration within a single disposable, consistent environment, without sacrificing any of the tools you're used to working with (editors, browsers, debuggers, etc.). Once you or someone else creates a single Vagrantfile, you just need to vagrant up and everything is installed and configured for you to work. Other members of your team create their development environments from the same configuration, so whether you're working on Linux, Mac OS X, or Windows, all your team members are running code in the same environment, against the same dependencies, all configured the same way. Say goodbye to "works on my machine" bugs.
+
 #### Preparations
 If you are running Windows, or any other OS where `git config --global core.autocrlf true` seems like a good idea - revert it to `git config --global core.autocrlf false` right now. If you are using a decent editor, it can handle UNIX line breaks just fine. If not, get a decent editor.
 
-Having this set to true can potentially cause you to commit the entire project with access modifiers 777, and we don't want that.
+Having this set to `true` can potentially cause you to commit the entire project with access modifiers 777, and we don't want that.
 
 #### Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 Depending on your OS, you may need to put VirtualBox's binary files on your environment path.
@@ -23,12 +31,16 @@ Username and password are both `vagrant`
 
 `mkvirtualenv onlineweb4`
 
-#### Installing required python packages for OnlineWeb4
+#### Making sure autocrlf in your git config is set to false
 
 The virtual machine is configured to allow sharing of folders between the guest and host OS. This folder is located at `/vagrant`
 
 `cd /vagrant`
 
+First make sure that the previously mentioned `git config --global core.autocrlf false` in your host OS is correct
+
+`git status`. If this returns a list of all of the files in the project, you have done something wrong on your host OS.
+
+#### Installing required python packages for OnlineWeb4
+
 `pip install -r requirements.txt`
-
-
