@@ -54,7 +54,7 @@ The virtual machine is configured to allow sharing of folders between the guest 
 
 First make sure that the previously mentioned `git config --global core.autocrlf false` in your host OS is correct
 
-`git status`. If this returns a list of all of the files in the project, you have done something wrong on your host OS.
+`git status`. If this returns a list of all of the files in the project, you most likely have different  autocrlf settings on your host and guest machine.
 
 #### Installing required python packages for OnlineWeb4
 
