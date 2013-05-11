@@ -1,3 +1,5 @@
+###### TLDR at the bottom. If you haven't used Vagrant before, read this article.
+
 #### What is Vagrant?
 
 Vagrant is a VirtualBox-wrapper that automatically installs, configures and provides network and sharing access to the virtual machine.
@@ -8,10 +10,16 @@ Stolen from [Why Vagrant?](http://docs.vagrantup.com/v2/why-vagrant/index.html)
 
 _The benefit of using Vagrant: all you basically have to do in order to have a development environment ready to go with OnlineWeb4, is running two commands each time you need to set up a new environment. You don't have to manually install many packages and figuring out what the errors you encounter are._
 
+_**Additional to that, a Vagrant box uses virtually no resources - only about 40MB RAM and minimal CPU power**_
+
+***
+
 #### Preparations
 If you are running Windows, or any other OS where `git config --global core.autocrlf true` seems like a good idea - revert it to `git config --global core.autocrlf false` right now. If you are using a decent editor, it can handle UNIX line breaks just fine. If not, get a decent editor.
 
 Having this set to `true` can potentially cause you to commit the entire project with non-UNIX-styled line breaks.
+
+***
 
 #### Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 Depending on your OS, you may need to put VirtualBox's binary files on your environment path.
@@ -24,6 +32,8 @@ Place yourself in the folder containing the git project, and type
 `vagrant up`
 
 The virtual machine will then proceed installing all packages required by OnlineWeb4.
+
+***
 
 #### Setting up your virtual environment
 
@@ -52,7 +62,7 @@ First make sure that the previously mentioned `git config --global core.autocrlf
 
 ## Things to know about your Vagrant VM
 
-`localhost` on your VM defaults to the loopback-device. You must therefor find your eth0 ip address by typing `ip a`
+`localhost` on your VM defaults to the loopback interface. You must therefor find your eth0 ip address by typing `ip a` to make the web server accessible by the host machine.
 
 Run your django-server with `python manage.py runserver <ip>:8000`
 
@@ -67,6 +77,23 @@ All of these commands are run on the _host_ OS in your project directory.
 * To reload your config, type `vagrant reload`
 
 The current config will set up port-forwarding for you. Port 22 is forwarded to 2222, and 8080 to 8080 on your host OS.
-* You can ssh into your machine with:
+* You can ssh into your machine with either of these:
  * `vagrant ssh`
  * ssh vagrant@localhost:2222
+
+
+***
+
+## TLDR;
+
+* Host machine:
+ * `git config --global core.autocrlf true`
+ * Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+ * Install [Vagrant](http://vagrantup.com/)
+ * `git clone git@github.com:dotKom/onlineweb4.git`
+ * `vagrant up`
+
+* Guest machine:
+ * `mkvirtualenv onlineweb4`
+ * `cd /vagrant`
+ * `pip install -r requirements.txt`
