@@ -17,7 +17,10 @@ _**Additional to that, a Vagrant box uses virtually no resources - only about 40
 #### Preparations
 If you are running Windows, or any other OS where `git config --global core.autocrlf true` seems like a good idea - revert it to `git config --global core.autocrlf false` right now. If you are using a decent editor, it can handle UNIX line breaks just fine. If not, get a decent editor.
 
-Having this set to `true` can potentially cause you to commit the entire project with non-UNIX-styled line breaks.
+* If you installed git with MSysGit or any other tool that gave you the option to set this variable to true:
+ * Edit your `git/etc/gitconfig` file and make sure that the file says `autocrlf false`. This value actually overwrites gits global config. This might require opening and editing the file in administrative mode, because git has a lock on the file.
+
+Having different settings on this variable on your host and guest machine is _NOT_ good.
 
 ***
 
