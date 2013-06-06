@@ -7,6 +7,7 @@ Welcome to the onlineweb4 wiki!
  * [[Manuell installasjon lokalt|Setting-up-your-dev-environment]]
 * [[Konvensjoner og Workflow|Diverse---Konvensjoner-og-Workflow]]
 * [[OS-Dependencies|OS-Dependencies]]
+* [[Upgrading to Django 1.5]]
 
 ## Diverse
 
