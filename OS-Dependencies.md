@@ -6,6 +6,11 @@ Av diverse grunner trenger vi disse pakkene:
     `Brukes i Offline, for å konvertere første side av pdf'en til png.`
 
     `Tested with version == 8:6.7.7.10.`
+* python-ldap
+
+    `Kreves for integrasjon mot ldap`
+
+    `From package repository. Tested on Ubuntu 12.04 precise with version == 2.3.13-1build1`
 
 * libjpeg-dev
 * libpng-dev
