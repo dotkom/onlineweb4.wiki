@@ -14,3 +14,5 @@ Av diverse grunner trenger vi disse pakkene:
 
 * libjpeg-dev
 * libpng-dev
+* libpq-dev
+`Kreves i prod for postgresql og må være med i Vagrant også
