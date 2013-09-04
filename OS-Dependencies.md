@@ -33,8 +33,8 @@ Av diverse grunner trenger vi disse pakkene:
 
 `sudo make install`
 
-`node -v`
+`node -v # sjekk at node er installert`
 
-`npm -v`
+`npm -v # sjekk at npm er installert`
 
 `sudo npm install -g less`
