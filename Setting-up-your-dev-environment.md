@@ -39,6 +39,28 @@
 
 `pip install -r requirements.txt`
 
+### If you want a node.js installation specific to your virtualenv
+
+`pip install nodeenv`
+
+Install node using nodeenv
+
+`nodeenv -v -p` `-v`: Verbose, so you see stuff is happening. `-p`: Install inside activated virtualenv.
+
+Reactivate your virtualenv
+
+Install django-compressor's node modules
+
+`npm install less`
+
+### If you want node.js globally available
+
+Install node-js via your package manager (typically named `nodejs`)
+
+Install the node module `less` via `npm`
+
+`npm install less`
+
 Run tests
 
 `nosetests tests/`
