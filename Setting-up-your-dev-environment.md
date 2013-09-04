@@ -61,6 +61,6 @@ Install the node module `less` via `npm`
 
 `npm install less`
 
-Run tests
+### Run tests
 
 `nosetests tests/`
