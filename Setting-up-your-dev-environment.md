@@ -51,7 +51,7 @@ Reactivate your virtualenv
 
 Install django-compressor's node modules
 
-`npm install less`
+`npm install -g less`
 
 ### If you want node.js globally available
 
