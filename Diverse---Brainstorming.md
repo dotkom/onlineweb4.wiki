@@ -110,7 +110,7 @@ Trondheim:
 * Tri
 * Sigurd 
 
-### Arbedisoppgaver
+### Arbeidsoppgaver
 
 #### Redesign
 
