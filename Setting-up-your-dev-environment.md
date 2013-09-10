@@ -59,7 +59,7 @@ Install node-js via your package manager (typically named `nodejs`)
 
 Install the node module `less` via `npm`
 
-`npm install less`
+`npm install -g less`
 
 ### Run tests
 
