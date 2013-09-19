@@ -3,7 +3,7 @@
 `sudo apt-get install python-setuptools`
 
 #### Install python-dev
-`sudo apt-get install python-dev`
+`sudo apt-get install libpq-dev python-dev`
 
 #### Install and initialize a virtual python environment
 
