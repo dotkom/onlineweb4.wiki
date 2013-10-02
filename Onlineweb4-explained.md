@@ -15,14 +15,14 @@ onlineweb4/
  * [[profiles/|onlineweb-apps-profiles]]
  * [[resourcecenter/|onlineweb-apps-resourcecenter]]
 * [[collected_static/|onlineweb-collected-static]]
-* [[files/|onlineweb-files]]
-* [[middleware/|middleware]]
-* [[onlineweb4/|onlineweb-onlineweb4]]  
-* [[scripts/|scripts]]
+* [[files/|onlineweb-files]]                       # Static files for onlineweb
+* [[middleware/|middleware]]                       # Custom middleware
+* [[onlineweb4/|onlineweb-onlineweb4]]             # This folder contains most settings
+* [[scripts/|scripts]]                             # Management scripts
 * [[templates/|templates]]
-* [[uploaded_media/|onlineweb-uploaded-media]]       # Uploaded media used only in dev  
+* [[uploaded_media/|onlineweb-uploaded-media]]     # Uploaded media used only in dev  
 * [[manage.py|managepy]]             # [django-admin](http://docs.djangoproject.com/en/dev/ref/django-admin/)  
-* [[README.md|onlineweb-readme]]             # Readme file that describes the project, used by github  
+* [[README.md|onlineweb-readme]]                   # Readme file that describes the project, used by github  
 * [[requirements.txt|onlineweb-requirements]]      # Dependencies for the project  
 * [[vagrantbootstrap.sh|Vagrant (VM)]]  
 * [[Vagrantfile|Vagrant (VM)]]  
