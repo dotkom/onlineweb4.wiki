@@ -24,5 +24,5 @@ onlineweb4/
 * [[manage.py|managepy]]             # [django-admin](http://docs.djangoproject.com/en/dev/ref/django-admin/)  
 * [[README.md|onlineweb-readme]]             # Readme file that describes the project, used by github  
 * [[requirements.txt|onlineweb-requirements]]      # Dependencies for the project  
-* [[vagrantbootstrap.sh|vagrant]]  
-* [[Vagrantfile|vagrant]]  
+* [[vagrantbootstrap.sh|Vagrant (VM)]]  
+* [[Vagrantfile|Vagrant (VM)]]  
