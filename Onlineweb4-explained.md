@@ -1,18 +1,18 @@
 * apps/  
-** api/  
-** article/  
-**    authentication/  
-**    autoconfig/  
-**    careeroportunity/  
-**    companyprofile/  
-**    events/  
-**    feedback/  
-**    mailinglists/  
-**    marks/  
-**    mommy/  
-**    offline/  
-**    profiles/  
-**    resourcecenter/  
+ * api/  
+ * article/  
+ * authentication/  
+ * autoconfig/  
+ * careeroportunity/  
+ * companyprofile/  
+ * events/  
+ * feedback/  
+ * mailinglists/  
+ * marks/  
+ * mommy/  
+ * offline/  
+ * profiles/  
+ * resourcecenter/  
 * collected_static/  
 * files/  
 * middleware/  
