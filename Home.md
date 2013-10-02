@@ -8,6 +8,7 @@ Welcome to the onlineweb4 wiki!
 * [[Konvensjoner og Workflow|Diverse---Konvensjoner-og-Workflow]]
 * [[OS-Dependencies|OS-Dependencies]]
 * [[Upgrading to Django 1.5]]
+* [[Onlineweb4 explained]]
 
 ## Diverse
 
