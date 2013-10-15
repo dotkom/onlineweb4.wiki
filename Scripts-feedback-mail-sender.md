@@ -1,5 +1,6 @@
 The sript feedback_mail_sender should be run once a day.
 
+### General Info
 It loops trough active feedback relations and generates mails to be sent based on the following information:
 * The first mail is sent the day after the event, if the content object has a start_date, or the day after the feedback relation is created.
 * Notifications are sent the two days before the feedback deadline is passed.
@@ -8,6 +9,7 @@ It loops trough active feedback relations and generates mails to be sent based o
 
 The respoinsible(see feedback_mail) gets a notification when the the first and the final mail is sent.
 
+### Technical Info
 To send mail notifications the object connected to the feedback relation should use the following methods:
 
 ### Mandatory
