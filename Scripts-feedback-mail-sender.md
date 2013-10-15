@@ -10,4 +10,5 @@ To send mail notifications the object connected to the feedback relation should 
 
 ### Optional
 * **feedback_date**
- * `Returns the start date of the "event" if this field is missing, the first notification will be sent the day after the feedback is made`
+ * `Returns the start date of the "event" if this field is missing, 
+the first notification will be sent the day after the feedback is made`
