@@ -2,7 +2,7 @@ To send mail notifications the object connected to the feedback relation should 
 
 ### Mandatory
 * **feedback_users** 
- * Returns a list of the users thats suposed to answer the feedback schema
+ * > Returns a list of the users thats suposed to answer the feedback schema
 * **feedback_title** 
  * `Returns a string representing what the feedback is about`
 * **feedback_mail**
