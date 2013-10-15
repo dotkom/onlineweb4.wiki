@@ -61,4 +61,5 @@ Do we need to have this feature? It can lead to confusion and is harder to maint
 First in the admin page, create a Feedback Schema
 Then Create a FeedbackRelation to a object
 Then visit /feedback/ to find the url to the given feedback
-- Sigurd
+
+-Sigurd
