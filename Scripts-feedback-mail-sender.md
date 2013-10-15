@@ -6,7 +6,7 @@ To send mail notifications the object connected to the feedback relation should 
 * **feedback_title** 
  * Returns a string representing what the feedback is about
 * **feedback_mail**
- * The "from" email address - defaults to settings.DEFAULT_FROM_MAIL
+ * The mailadress people should refer to for information regarding the feedback schema.
 
 ### Optional
 * **feedback_date**
