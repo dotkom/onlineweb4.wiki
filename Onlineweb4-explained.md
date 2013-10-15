@@ -19,6 +19,7 @@ onlineweb4/
 * [[middleware/|middleware]]                       # Custom middleware
 * [[onlineweb4/|onlineweb-onlineweb4]]             # This folder contains most settings
 * [[scripts/|scripts]]                             # Management scripts
+ * [[feedback_mail_sender/|scripts-feedback_mail_sender]] 
 * [[templates/|templates]]
 * [[uploaded_media/|onlineweb-uploaded-media]]     # Uploaded media used only in dev  
 * [[manage.py|managepy]]             # [django-admin](http://docs.djangoproject.com/en/dev/ref/django-admin/)  
