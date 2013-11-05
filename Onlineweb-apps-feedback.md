@@ -67,7 +67,7 @@ Then visit /feedback/ to find the url to the given feedback
 ### Håkon's Updates
 * Marks are given automaticly through the [feedback_mail_sender](Scripts-feedback-mail-sender)
 * Field of study data is pulled from the user object and FieldOfStudyQuestion has been removed.
-* Graphs are drawn using the [Jqplot](www.jqplot.com) jquery plugin.
+* Graphs are drawn using the [Jqplot](http://www.jqplot.com) jquery plugin.
 
 **TODO**
 * Check permissions for /results
