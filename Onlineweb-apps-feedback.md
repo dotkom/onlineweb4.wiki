@@ -63,3 +63,13 @@ Then Create a FeedbackRelation to a object
 Then visit /feedback/ to find the url to the given feedback
 
 -Sigurd
+
+### Håkon's Updates
+* Marks are given automaticly through the [feedback_mail_sender](Scripts-feedback-mail-sender)
+* Field of study data is pulled from the user object and FieldOfStudyQuestion has been removed.
+* Graphs are drawn using the [Jqplot](jqplot.com) jquery plugin.
+
+**TODO**
+* Check permissions for /results
+* Check permissions for /chartdata
+* Filter bad text answers.
