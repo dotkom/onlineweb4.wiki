@@ -73,3 +73,5 @@ Then visit /feedback/ to find the url to the given feedback
 * Check permissions for /results
 * Check permissions for /chartdata
 * Filter bad text answers.
+* Permission tests
+* Feedback archive
