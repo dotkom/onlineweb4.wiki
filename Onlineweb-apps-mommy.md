@@ -1,5 +1,3 @@
-Mommy-scheduler
-===============
 
 This is a very simple wrapper for [APSchduler](http://pythonhosted.org/APScheduler/) for Django.
 
