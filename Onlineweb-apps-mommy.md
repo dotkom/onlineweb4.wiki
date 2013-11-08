@@ -1,4 +1,3 @@
-
 This is a very simple wrapper for [APSchduler](http://pythonhosted.org/APScheduler/) for Django.
 
 ## configuration:
@@ -75,3 +74,5 @@ LOGGING = {
 For the scheduler to start running, one must load urls.py. 
 This is done my doing a simple pageload somewhere in your application, and you
 only need to do it *once*
+
+- Sigurd
