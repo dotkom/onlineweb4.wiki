@@ -33,6 +33,7 @@ The status codes are modelled after HTTP.
 * 4XX = client error (user related)
  * 400 - Event has no rule_bundles, and user is not member
  * 401 - User has an offset signup due to marks
+ * 402 - User will get access in the future
  * 410 - User does not satisfy FieldOfStudyRule
  * 411 - User does not satisfy GradeRule
  * 412 - User does not satisfy UserGroupRule
