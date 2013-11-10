@@ -32,9 +32,13 @@ The status codes are modelled after HTTP.
  * 212 - User satisfies UserGroupRule
 * 4XX = client error (user related)
  * 400 - Event has no rule_bundles, and user is not member
+ * 401 - User has an offset signup due to marks
  * 410 - User does not satisfy FieldOfStudyRule
  * 411 - User does not satisfy GradeRule
  * 412 - User does not satisfy UserGroupRule
+ * 420 - User has an offset signup due to FieldOfStudyRule
+ * 421 - User has an offset signup due to GradeRule
+ * 422 - User has an offset signup due to UserGroupRule
 * 5XX = server error (event related)
  * 500 - Event is not and AttendanceEvent
  * 501 - Registration is not opened yet
