@@ -2,6 +2,12 @@ Events is one of the most important apps we have. The design of onlineweb4 is ma
 
 * * *
 
+### Event components
+
+[[PDFCreator]]
+
+* * *
+
 #### Eligibility
 
 Signup for events is controlled for each user by calling: 
