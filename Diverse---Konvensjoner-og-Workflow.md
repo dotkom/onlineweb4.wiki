@@ -21,7 +21,7 @@ location = models.CharField("beliggenhet", ... )
 
 I tillegg ønsker vi å tilby oversettelse av alt vi uttrykker på norsk gjennom kode i webben. Dette gjøres med en translate funksjon som fins i django.
 
-Vi bruker ugettext_lazy for dette:
+Vi bruker ugettext for dette:
 `
 from django.utils.translation import ugettext_lazy as _
 `
