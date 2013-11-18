@@ -12,6 +12,7 @@ Welcome to the onlineweb4 wiki!
 
 ## Diverse
 
+* [[Triks i ludo|Diverse---Triks-i-ludo]]
 * [[Konvensjoner og Workflow|Diverse---Konvensjoner-og-Workflow]]
 * [[Brainstorming|Diverse---Brainstorming]]
 * [[Spesifikasjonsdiskusjon|Diverse---Spec.-diskusjon]]
