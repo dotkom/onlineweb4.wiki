@@ -19,6 +19,7 @@ Welcome to the onlineweb4 wiki!
 
 ## Administrativt
 
+* [[Produksjonssetting|Produksjonssetting]]
 * [[Oppgavefordeling|Oppgavefordeling]]
 
 _Husk at man kan klone wiki-repoet og gjøre endringer utenfor Githubs interface.
