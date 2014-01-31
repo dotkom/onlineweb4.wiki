@@ -9,5 +9,6 @@
 * python manage.py syncdb --migrate
 * python manage.py collectstatic #Svar Yes når den spør, dette overskriver statiske filer som har endret seg
 * supervisorctl restart onlineweb4
+* supervisorctl restart mommy
 * service nginx restart
 
