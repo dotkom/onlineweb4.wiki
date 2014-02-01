@@ -2,7 +2,7 @@
 
 * ssh root@morgan.online.ntnu.no #Logg inn
 * cd /var/websites/onlineweb4
-* source /usr/local/pythonenv/onlineweb4/bin/active
+* source /usr/local/pythonenv/onlineweb4/bin/activate
 * git fetch --tags
 * git checkout <tag navn, altså versjon>
 * pip install -r requirements.txt
