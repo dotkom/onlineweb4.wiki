@@ -33,6 +33,7 @@ Since the eligible method is quite complicated, the dictionary will also return 
 The status codes are modelled after HTTP.
 * 2XX = successful
  * 200 - Event has no rule_bundles, and user is member
+ * 201 - Guest attendance enabled
  * 210 - User satisfies FieldOfStudyRule
  * 211 - User satisfies GradeRule
  * 212 - User satisfies UserGroupRule
