@@ -3,6 +3,7 @@
 * ssh root@morgan.online.ntnu.no #Logg inn
 * cd /var/websites/onlineweb4
 * source /usr/local/pythonenv/onlineweb4/bin/activate
+* find . -name '*.pyc' -delete
 * git fetch --tags
 * git checkout "tag navn, altså versjon"
 * pip install -r requirements.txt
