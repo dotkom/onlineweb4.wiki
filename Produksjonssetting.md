@@ -7,8 +7,9 @@
 * git fetch --tags
 * git checkout "tag navn, altså versjon"
 * pip install -r requirements.txt
-* python manage.py syncdb --migrate
-* python manage.py collectstatic #Svar Yes når den spør, dette overskriver statiske filer som har endret seg
+* python manage.py syncdb
+* python manage.py migrate --delete-ghost-migrations
+* python manage.py collectstatic --no-input
 * supervisorctl restart onlineweb4
 * supervisorctl restart mommy
 * service nginx restart
