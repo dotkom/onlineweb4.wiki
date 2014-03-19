@@ -1,3 +1,5 @@
+###### THIS PAGE IS OUTDATED! USE THE GUIDE ON THE FRONT PAGE.
+
 ###### TLDR at the bottom. If you haven't used Vagrant before, read this article.
 
 #### What is Vagrant?
