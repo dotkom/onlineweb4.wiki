@@ -1,5 +1,3 @@
-###### THIS PAGE IS OUTDATED! USE THE GUIDE ON THE FRONT PAGE.
-
 ###### TLDR at the bottom. If you haven't used Vagrant before, read this article.
 
 #### What is Vagrant?
@@ -34,6 +32,7 @@ Depending on your OS, you may need to put VirtualBox's binary files on your envi
 `git clone git@github.com:dotKom/onlineweb4.git`
 
 Place yourself in the folder containing the git project, and type
+
 `vagrant up`
 
 The virtual machine will then proceed installing all packages required by OnlineWeb4.
@@ -43,14 +42,15 @@ The virtual machine will then proceed installing all packages required by Online
 #### Setting up your virtual environment
 
 Place yourself in the folder containing the git project, and type
-`vagrant ssh`. If you want you can also ssh to the machine with your regular way of ssh-ing.
-Username and password are both `vagrant`
 
-`mkvirtualenv onlineweb4`
+`vagrant ssh`
+
+If you want you can also ssh to the machine with your regular way of ssh-ing.
+Username and password are both `vagrant`
 
 #### Making sure autocrlf in your git config is set to false
 
-The virtual machine is configured to allow sharing of folders between the guest and host OS. This folder is located at `/vagrant`
+The virtual machine is configured to allow sharing of folders between the guest and host OS. This folder is located at `/vagrant`. Place youself in the project directory with
 
 `cd /vagrant`
 
@@ -58,9 +58,39 @@ First make sure that the previously mentioned `git config --global core.autocrlf
 
 `git status`. If this returns a list of all of the files in the project, you most likely have different  autocrlf settings on your host and guest machine.
 
+#### Create a virtual environment for the project
+
+`mkvirtualenv onlineweb4`
+
 #### Installing required python packages for OnlineWeb4
 
 `pip install -r requirements.txt`
+
+
+***
+
+## First run
+
+#### Sync and migrate DB
+
+`python manage.py syncdb --migrate`
+
+#### Create a superuser
+
+`python manage.py createsuperuser`
+
+#### Run the server
+
+`python manage.py runserver 0.0.0.0:8000`
+
+Access the page from your host machine using `http://localhost:8001`
+
+
+***
+
+To get back into the virtual environment next time you fire up the project, type
+
+`workon <env name>` i.e. `workon onlineweb4` 
 
 
 ***
@@ -98,8 +128,12 @@ The current config will set up port-forwarding for you. Port 22 is forwarded to 
  * Install [Vagrant](http://vagrantup.com/)
  * `git clone git@github.com:dotKom/onlineweb4.git`
  * `vagrant up`
+ * `vagrant ssh`
 
 * Guest machine:
  * `mkvirtualenv onlineweb4`
  * `cd /vagrant`
  * `pip install -r requirements.txt`
+ * `python manage.py syncdb --migrate`
+ * `python manage.py createsuperuser`
+ * `python manage.py runserver 0.0.0.0:8000`
