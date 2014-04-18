@@ -5,6 +5,7 @@ Welcome to the onlineweb4 wiki!
 * Oppsett av utviklingsmiljø
  * [[Vagrant (VM)|Vagrant-(VM)]]
  * [[Manuell installasjon lokalt|Setting-up-your-dev-environment]]
+* [[Konfigurering av utviklerverktøy]]
 * [[Konvensjoner og Workflow|Diverse---Konvensjoner-og-Workflow]]
 * [[OS-Dependencies|OS-Dependencies]]
 * [[Onlineweb4 explained]]
@@ -12,7 +13,6 @@ Welcome to the onlineweb4 wiki!
 ## Diverse
 
 * [[Triks i ludo|Diverse---Triks-i-ludo]]
-* [[Konvensjoner og Workflow|Diverse---Konvensjoner-og-Workflow]]
 * [[Brainstorming|Diverse---Brainstorming]]
 * [[Spesifikasjonsdiskusjon|Diverse---Spec.-diskusjon]]
 * [[Ideer for fremtiden|Diverse---Ideer-for-fremtiden]]
