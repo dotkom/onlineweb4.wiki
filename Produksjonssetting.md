@@ -14,3 +14,6 @@
 * supervisorctl restart mommy
 * service nginx restart
 
+Om det er endret watson-parametere, eller watson trenger indeksering (not likely)
+* python manage.py buildwatson
+
