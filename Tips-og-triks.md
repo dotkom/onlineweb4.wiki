@@ -9,7 +9,7 @@ Putt `FEEDBACK_MAIL_SCHEDULER = False` i local.py
 
 For og fjerne output fra databasen og south legg til følgende i slutten av local.py
 
-`LOGGING = {
+LOGGING = {
     'version': 1,
     'disable_existing_loggers': False,
     'filters': {
@@ -35,4 +35,4 @@ For og fjerne output fra databasen og south legg til følgende i slutten av loca
         'propagate': False,
         }
     }
-}'
+}
