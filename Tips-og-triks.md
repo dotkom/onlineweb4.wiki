@@ -9,10 +9,11 @@ Putt `FEEDBACK_MAIL_SCHEDULER = False` i local.py
 
 For og fjerne output fra databasen og south legg til følgende i slutten av local.py
 
-LOGGING = {
-    'version': 1,
-    'disable_existing_loggers': False,
-    'filters': {
+```
+LOGGING = {    
+    'version': 1, 
+    'disable_existing_loggers': False, 
+    'filters': {  
         'require_debug_false': {
             '()': 'django.utils.log.RequireDebugFalse'
         }
@@ -36,3 +37,4 @@ LOGGING = {
         }
     }
 }
+```
