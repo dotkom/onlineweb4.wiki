@@ -7,34 +7,26 @@ For å hindre testene i å starte scheduler, f.eks. fra FeedbackMail?
 
 Putt `FEEDBACK_MAIL_SCHEDULER = False` i local.py
 
-For og fjerne output fra databasen og south legg til følgende i slutten av local.py
+For og fjerne output fra databasen og south kopier hele `LOGGING` fra base.py inn i local og gjør følgende endringer:
 
-```
-LOGGING = {    
-    'version': 1, 
-    'disable_existing_loggers': False, 
-    'filters': {  
-        'require_debug_false': {
-            '()': 'django.utils.log.RequireDebugFalse'
-        }
-    },
-    'handlers': {
+Legg til under handler
+``` 
         'null':{
             'level': 'DEBUG',
             'class': 'logging.NullHandler',
-        }
+        }.
+``` 
+Legg til under loggers
+``` 
+    'django.db' : {
+        'handlers' : ['null'],
+        'level' : 'DEBUG',
+        'propagate': False,
     },
-    'loggers': {
-        'django.db' : {
+    'south' : {
         'handlers' : ['null'],
         'level' : 'DEBUG',
         'propagate': False,
-        },
-        'south' : {
-        'handlers' : ['null'],
-        'level' : 'DEBUG',
-        'propagate': False,
-        }
-    }
+    },
 }
 ```
