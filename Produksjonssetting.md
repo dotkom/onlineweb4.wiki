@@ -1,8 +1,8 @@
 * Lag release på github. Sjekk versjonsnummer og skriv semidetaljert hva releasen dreier seg om. Se på andre releases for inspirasjon.
 
-* ssh root@morgan.online.ntnu.no #Logg inn
-* cd /var/websites/onlineweb4
-* source /usr/local/pythonenv/onlineweb4/bin/activate
+* ssh root@nansen.online.ntnu.no #Logg inn
+* cd /srv/www/onlineweb4/onlineweb4
+* source /srv/www/onlineweb4/env/bin/activate
 * find . -name '*.pyc' -delete
 * git fetch --tags
 * git checkout "tag navn, altså versjon"
@@ -16,4 +16,3 @@
 
 Om det er endret watson-parametere, eller watson trenger indeksering (not likely)
 * python manage.py buildwatson
-
