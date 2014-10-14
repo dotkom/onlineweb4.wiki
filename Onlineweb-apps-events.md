@@ -12,7 +12,7 @@ Events is one of the most important apps we have. The design of onlineweb4 is ma
 
 Signup for events is controlled for each user by calling: 
 ```python
-Event.is_eligible_for_signup(user)
+AttendanceEvent.is_eligible_for_signup(user)
 ```
 
 This method will return a dictionary with at least a key named 'status', which will be True or False.
@@ -51,7 +51,6 @@ The status codes are modelled after HTTP.
  * 431 - User has an offset signup due to Marks + GradeRule
  * 432 - User has an offset signup due to Marks + UserGroupRule
 * 5XX = server error (event related)
- * 500 - Event is not and AttendanceEvent
  * 501 - Registration is not opened yet
  * 502 - Registration is closed
  * 503 - Event is full
