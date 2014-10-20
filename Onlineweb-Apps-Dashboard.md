@@ -36,6 +36,7 @@ def index(request):
 Templates extender dashboard_base.html som ligger i template root folderen. Følgende blocks må overrides:
 
 * {% block title %}
+* {% block page-header %}
 * {% block breadcrumbs %}
 * {% block content %}
 
@@ -45,6 +46,8 @@ Templates extender dashboard_base.html som ligger i template root folderen. Føl
 <li><a href="/dashboard/app/">App</a></li>
 <li>Appmodule</li>
 ```
+
+{% page-header %} skal bare inneholde tekst.
 
 Følgende blocks kan utvides:
 
