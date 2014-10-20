@@ -6,6 +6,7 @@ onlineweb4/
  * [[autoconfig/|onlineweb-apps-autoconfig]]
  * [[careeroportunity/|onlineweb-apps-careeroportunity]]
  * [[companyprofile/|onlineweb-apps-companyprofile]]
+ * [[dashboard/|onlineweb-apps-dashboard]]
  * [[events/|onlineweb-apps-events]]
  * [[feedback/|onlineweb-apps-feedback]]
  * [[mailinglists/|onlineweb-apps-mailinglists]]
