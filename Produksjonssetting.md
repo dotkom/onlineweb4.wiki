@@ -12,6 +12,7 @@
 * python manage.py collectstatic --noinput
 * supervisorctl restart onlineweb4
 * supervisorctl restart mommy
+* service memcached restart
 * service nginx restart
 
 Om det er endret watson-parametere, eller watson trenger indeksering (not likely)
