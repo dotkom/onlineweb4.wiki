@@ -4,10 +4,10 @@ Welcome to the onlineweb4 wiki!
 
 * Oppsett av utviklingsmiljø
  * [[Vagrant (VM)|Vagrant-(VM)]]
- * [[Manuell installasjon lokalt|Setting-up-your-dev-environment]]
+ * [[Manual install|Setting-up-your-dev-environment]]
 * Konfigurering av utviklerverktøy
  * [[PyCharm med remote interpreter i Vagrant|PyCharm-and-Vagrant]]
-* [[Konvensjoner og Workflow|Diverse---Konvensjoner-og-Workflow]]
+* [[Konventions and Workflow|Diverse---Konvensjoner-og-Workflow]]
 * [[OS-Dependencies|OS-Dependencies]]
 * [[Onlineweb4 explained]]
 
