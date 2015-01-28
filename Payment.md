@@ -21,3 +21,29 @@
 * Slenge inn en knapp i påmeldingsboksen
 * Ny boks med litt mer meta info om betalingen?
 
+### Historikk 
+* logging
+ * added date 
+ * change date
+ * last change
+
+### Hvis ikke betalt
+* automatisk av melding dersom man ikke har betalt
+* Bump fra venteliste
+* Automatisk prikk
+
+### Forskjellige priser
+* ikke relevant?
+* kan bli relevant i fortiden?
+
+### Knapp
+* Ha en knapp på min side
+* Knapp under event-info
+ * Kan putte inn mer enn bare betaling
+* Knapp ved siden av påmelding knapp
+ * Samler din status
+
+### pros and cons ved ikke påmeldt før betaling
+* Arrkkom får penger med en gang
+* Hidden events
+* Boolean løsning 
