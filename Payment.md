@@ -19,6 +19,7 @@
 * Hvordan skal vi integrere det med attendee objectet (paid flagget)
 * Støtte for flere "priser" per event?
 * Hidden events (Julebord etc)
+* Gjestepåmelding
 
 #### Skal man kunne melde seg på uten og betale (sånn som det er nå)
 * Betale for og melde seg på
