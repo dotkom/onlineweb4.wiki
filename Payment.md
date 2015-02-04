@@ -29,6 +29,8 @@
  * Hva skjer når fristen går ut? (Blir meldt av automatisk, prikk, utsettelse, etc)
   * Venteliste bumps (Står på en mail fra thingwall at rimelig tid for betaling hvis du blir bumpa er 48 timer)
 
+Kan støtte begge ved og ha et flag (Enda mer jobb)
+
 ### Selve betalingen
 * Slenge inn en knapp i påmeldingsboksen
 * Ny boks med litt mer meta info om betalingen?
@@ -43,8 +45,4 @@
 * Knapp under event-info
  * Kan putte inn mer enn bare betaling
 * Knapp ved siden av påmelding knapp
- * Samler din status
-
-### pros and cons ved ikke påmeldt før betaling
-* Arkom får penger med en gang
-* Boolean løsning 
+ * Samler din status 
