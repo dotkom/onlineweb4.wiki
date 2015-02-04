@@ -6,9 +6,9 @@
 * Payment Deadline (optional)
 
 //for logging/history
-* added date 
-* change date
-* last change
+* added_date 
+* changed_date
+* last_changed_by
 
 ### PaymentRelation object 
 * Payment
