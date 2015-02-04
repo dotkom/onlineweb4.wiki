@@ -7,7 +7,7 @@
 
 //for logging/history
 * added_date 
-* changed_date
+* last_changed_date
 * last_changed_by
 
 ### PaymentRelation object 
