@@ -1,6 +1,6 @@
 Onlinewebs payment system uses [Stripes custom checkout system](https://stripe.com/docs/checkout#integration-custom)
 
-# Short models description
+# Short model description
 
 ### Payment
 The main object that contains a generic link to a content object (Event, prokom thingy, etc)  
