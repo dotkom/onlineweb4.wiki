@@ -7,8 +7,7 @@
 * git fetch --tags
 * git checkout "tag navn, altså versjon"
 * pip install -r requirements.txt
-* python manage.py syncdb
-* python manage.py migrate --delete-ghost-migrations
+* python manage.py migrate --noinput
 * python manage.py collectstatic --noinput
 * supervisorctl restart onlineweb4
 * supervisorctl restart mommy
