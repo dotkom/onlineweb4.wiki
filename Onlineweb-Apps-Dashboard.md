@@ -21,7 +21,7 @@ from guardian.decorators import permission_required
 from apps.dashboard.tools import get_base_context
 
 @login_required
-@permission_required('app.view_somemodel', raise403=True)
+@permission_required('app.view_somemodel', return_403=True)
 def index(request):
 
     context = get_base_context(request)
@@ -103,7 +103,7 @@ from django.contrib.auth.decorators import login_required
 from guardian.decorators import permission_required
 
 @login_required
-@permission_required('app.view_mymodel', raise403=True)
+@permission_required('app.view_mymodel', return_403=True)
 def new_entry(post):
     if request.method == 'POST':
         if not request.user.has_perm('app.add_mymodel'):
@@ -113,3 +113,32 @@ def new_entry(post):
 ```
 
 Alternativt kan man bytte ut tilgangen `@permission_required` benytter til `app.add_mymodel`. Dette vil dog gjøre at folk med `view_mymodel` ikke engang kan få opp formet for å opprette et objekt. Men det er litt up to you.
+
+### Dashboard.js
+
+`dashboard.js` inneholder flere hjelpemetoder som kan brukes over alt i dashboardet. Som default sjekker den om man har jQuery og jQuery.cookie pluginen, binder opp sidebar og toggle sidebar knappene, setter opp CSRF-settings for AJAX osv.
+
+Nyttige metoder som man kan bruke fra Dashboard.js:
+
+```
+# AJAX CSRF-PRESET HELPER:
+var success = function (data) { // do some stuff with returned ajax data }
+var error = function (xhr, statusText, returnedError) { // do some stuff with ajax error }
+var data = { // some JSON data } or null if no data needed
+var type = null or 'json'
+var method = 'GET' or 'POST'
+var url = 'someurl'
+
+Dashboard.tools.ajax(method, url, data, success, error, type)
+
+# DATETIMEPICKER
+<div class="input-group dtp">
+    <input type="text" id="somedatefield" />
+    <span class="input-group-addon datepickerbutton">
+        <i class="fa fa-calendar fa-lg"></i>
+    </span>
+</div>
+
+# Legg til klassen dtp på input-group diven, og klassen datepickerbutton på input-group-addonen man ønsker
+# skal være knappen. Så vil dashboard.js automatisk binde knappen til riktig felt.
+```
