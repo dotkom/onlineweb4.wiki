@@ -59,3 +59,23 @@ Confirmation mail is sent and the payment_relation object is created automatical
 
 # Dashboard
 TBA
+
+
+
+# Functional testing checklist
+Note! check that the mails sent are correct
+
+## View
+* Instant payment
+* Payment after attendance
+* Multiple payments
+
+## Payment delay
+* Waitlist bump (Without payment)
+* Waitlist bump (with payment, deadline over 2 days in the future)
+* Waitlist bump (with payment, deadline less than 2 days in the future) - Should create paymentdelay object.
+
+## Mommy
+* Not paid less than 3 days left of deadline.
+* Not paid deadline passed.
+TODO PaymentDelay
