@@ -88,4 +88,4 @@ Note! check that the mails sent are correct
 
 * PaymentDelay - Notification sent when valid_to <= 1 day
 * PaymentDelay valid_to passed - Mark given - Unatend if unatend_deadline not passed.
-* PaymentDelay valid_to passed - Mark given - Block users from future events. (Will not be done yet)
+* PaymentDelay valid_to passed - Mark given - if unatend_deadline passed - Block users from future events. (Will not be done yet)
