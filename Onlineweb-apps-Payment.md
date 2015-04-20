@@ -69,13 +69,23 @@ Note! check that the mails sent are correct
 * Instant payment
 * Payment after attendance
 * Multiple payments
+* Payment with delay
+* Refund and unattended
+* Unattend_deadline passed
+* Attend without payment
+* Untatend without payment
 
-## Payment delay
+## Waitlist
 * Waitlist bump (Without payment)
 * Waitlist bump (with payment, deadline over 2 days in the future)
 * Waitlist bump (with payment, deadline less than 2 days in the future) - Should create paymentdelay object.
+* Waitlist bump (with payment type 3(delay)) - Creates paymentDelay object with deadline = (now + payment.delay)  
 
 ## Mommy
 * Not paid less than 3 days left of deadline.
 * Not paid deadline passed.
-TODO PaymentDelay
+* Not paid - Has payment delay
+
+* PaymentDelay - Notification sent when valid_to <= 1 day
+* PaymentDelay valid_to passed - Mark given - Unatend if unatend_deadline not passed.
+* PaymentDelay valid_to passed - Mark given - Block users from future events. (Will not be done yet)
