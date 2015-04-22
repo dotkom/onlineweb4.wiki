@@ -3,32 +3,45 @@ Onlinewebs payment system uses [Stripes custom checkout system](https://stripe.c
 # Short model description
 
 ### Payment
-The main object that contains a generic link to a content object (Event, prokom thingy, etc)  
-This object contains a price, deadline(optional) and a boolean for instant payment.  
-If the instant payment field is set the user is required to pay before attending.  
+The main object that contains a generic link to a content object (Event, prokom thingy, etc)
+This object has 3 types:
+* Instant - User have to pay before attending
+* Deadline - A deadline is set and users have to pay within the deadline
+* Delay - The payment deadline is a custom amount of days after attending.
 
 ### PaymentRelation
 The link between the payment and a user. Also contains an unique id and the time of purchase.
 
+### PaymentPrice
+To allow a payment to have multiple prices, a PaymentPrice object contains a price and a description.
+
+### PaymentDelay
+Object used to give users extra time.
+Given to attending users when using payment mode 3(Delay).
+Given to users bumped from the wait list if the payment.deadline > 2 days.
 
 # Setting up payment for an object
 
-The example code is from events and references to events should be changed with your own object.
+The example code is from events and references to AttendanceEvent should be changed with your own object.
 
 ### Add payments to request.session
 
-The request.session should have a list of payments. (This is to support multiple different forms of payment for for instance an event).  
+The request.session should have a payment id.  
 This should be done in the view method that loads the template with the payment button.  
 The payments should be passed with the context.
 
 ```python
-payments = Payment.objects.filter(content_type=ContentType.objects.get_for_model(Event), object_id=event_id)
-if payments:
-   request.session['payment_ids'] = [payment.id for payment in payments]
+try:
+ payment = Payment.objects.get(content_type=ContentType.objects.get_for_model(AttendanceEvent), object_id=event_id)
+ request.session['payment_id'] = payment.id
+except Payment.DoesNotExist:
+
 ```
 _events/views.py - details_
 
 ### The object should implement the following methods
+
+
 1. payment_description()  
 Return: String  
 Description: Used as the title for the payment and confirmation mail  
