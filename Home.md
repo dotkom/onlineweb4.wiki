@@ -7,7 +7,7 @@ Welcome to the onlineweb4 wiki!
  * [[Manual install|Setting-up-your-dev-environment]]
 * Konfigurering av utviklerverktøy
  * [[PyCharm med remote interpreter i Vagrant|PyCharm-and-Vagrant]]
-* [[Konvensjoner and Workflow|Diverse---Konvensjoner-og-Workflow]]
+* [[Konvensjoner and Workflow|Konvensjoner-og-workflow-i-OW4]]
 * [[OS-Dependencies|OS-Dependencies]]
 * [[Onlineweb4 explained]]
 
