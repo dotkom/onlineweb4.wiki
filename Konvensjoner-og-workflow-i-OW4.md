@@ -17,32 +17,42 @@ JavaScript-koden i ow4 skal kjøres i strict mode, og skrives med tilstrekkelig 
 
 Alle funksjoner skal være deklarert før de benyttes. Det skal __alltid__ være et mellomrom mellom nøkkelordet `function` parentesen:
 
-    function () { ... }
+```JavaScript
+function () { ... }
+```
 
 I navngitte funksjoner skal vil parentesene følge etter funksjonsnavnet, uten mellomrom:
 
-    function MinFunksjon() { ... }
+```JavaScript
+function MinFunksjon() { ... }
+```
 
 Alle funksjoner skal defineres som et uttrykk:
 
-    var funksjonsnavn = function () {
-        // ... 
-    };
+```JavaScript
+var funksjonsnavn = function () {
+    // ... 
+};
+```
 
 Ikke denne måten
 
-    function funksjonsnavn() {
-        // ...
-    }
+```JavaScript
+function funksjonsnavn() {
+    // ...
+}
+```
 
 
 ### "Klassenavn"
 
 Klassenavn skal alltid starte med stor forbokstav. Vi benytter oss av _CamelCase_ i klassenavn når vi skal sette sammen flere ord. Klassefunksjonen skal også være definert med navn:
 
-    var MinKlasse = function MinKlasse() {
-
-    };
+```JavaScript
+var MinKlasse = function MinKlasse() {
+    // ...
+};
+```
 
 ### Funksjonsnavn
 Funksjonsnavn skal alltid starte med liten forbokstav. Vi benytter oss av _camelCase_ i funksjonsnavn når vi skal sette sammen flere ord.
@@ -52,9 +62,11 @@ Funksjonsnavn skal alltid starte med liten forbokstav. Vi benytter oss av _camel
 
 __Konstruktøren skal se slik ut__
 
-    var MinKlasse = function MinKlasse() {
-        // ...
-    };
+```JavaScript
+var MinKlasse = function MinKlasse() {
+    // ...
+};
+```
 
 __Objektmetoder defineres__ på funksjonens _prototype_:
 
@@ -62,6 +74,7 @@ __Objektmetoder defineres__ på funksjonens _prototype_:
 MinKlasse.prototype.minFunksjon = function () {
     // ...
 };
+``` 
 
 __Statiske metoder__ defineres direkte på _klassen_:
 
@@ -74,10 +87,56 @@ MinKlasse.minStatiskeFunksjon = function () {
 ## Eksempel på en JavaScript-fil (Utils.js)
 
 ```JavaScript
-var Utils = function () {
+var Utils = function Utils() {
+    // Alltid ha med definisjonen selv om den er tom
+}
 
+Utils.makeApiRequest = function (request) {
+    $.ajax({
+        url: request.url,
+        error: function (error) {
+            request.callback(error);
+        },
+        success: function (data) {
+            request.callback(null, data);
+        }
+    });
+};
+```
+
+Benyttes på denne måten:
+```JavaScript
+Utils.makeApiRequest({ ... });
+```
+
+## Eksempel på en JavaScript-fil med objektmetoder (ArticleWidget)
+
+```JavaScript
+var ArticleWidget = function ArticleWidget() {
+    var that = this;
+    Utils.makeApiRequest({
+        url: '',
+        callback = that.render
+    });
+};
+
+ArticleWidget.prototype.render = function (err, data) {
+    if (err) {
+        // håndter feil
+        return;
+    }
+
+    // behandle data
 }
 ```
+
+Benyttes på denne måten:
+```JavaScript
+new ArticleWidget();
+```
+
+
+
 
 # Pull requests
 
