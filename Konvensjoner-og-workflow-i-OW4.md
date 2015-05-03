@@ -21,7 +21,7 @@ Alle funksjoner skal være deklarert før de benyttes. Det skal __alltid__ være
 function () { ... }
 ```
 
-I navngitte funksjoner skal vil parentesene følge etter funksjonsnavnet, uten mellomrom:
+I navngitte funksjoner skal parentesene følge etter funksjonsnavnet, uten mellomrom:
 
 ```JavaScript
 function MinFunksjon() { ... }
@@ -181,7 +181,7 @@ Vi vil derfor __ikke__ skrive noe slikt:
 Dette er oversiktlig for deg som skriver kode, men vil være døden for større nettsider (da med høy trafikk og mye krevende innhold). Legg her merke til at nivå 5 vil tolkes i CSS-koden som:
 
 ```css
-#article #header .author .img .description {
+#article header .author .img .description {
   ...
 }
 ```
