@@ -121,6 +121,7 @@ Utils.makeApiRequest({ ... });
 ```JavaScript
 var ArticleWidget = function ArticleWidget() {
     var that = this;
+
     Utils.makeApiRequest({
         url: '',
         callback = that.render
