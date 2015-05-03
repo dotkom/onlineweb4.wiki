@@ -147,6 +147,117 @@ Hold JavaScript-filene rene. Unngå å benytte unødvendig mange closures. Slik 
 
 Alle JavaScript-filer skal inkluderes i bunn av HTML-dokumentene (med mindre annen funksjonalitet er tiltenkt). Derfor trenger vi heller ikke benytte oss av jQuerys _ready_-funksjon. 
 
+--- 
+
+# CSS / LESS
+
+OW4 benytter seg av LESS for å gjøre stilskrivingen mer oversiktlig for utvikleren. LESS introdueserer mange nyttige måter for å strukturere koden på, men da også en del fallgruver.
+
+## Nøsting av klasser/regler
+
+Vi ønsker å unngå så mye nøsting som mulig. La nøstingen være et minimum. Vi vil ikke overdrive klassebruk, men ei ønsker vi å overdrive nøsting. La 3 nivåer være en pekepin for maksimum antall nøstede regler.
+
+Vi vil derfor ikke skrive noe slikt:
+
+```less
+#article {
+  header {
+    .author {
+      .name { ... }
+      .mail { ... }
+      .img {
+        .description { ... }
+      }
+    }
+  }
+}
+```
+
+Dette er oversiktlig for deg som skriver kode, men vil være døden for større nettsider (da med høy trafikk og mye krevende innhold). Legg her merke til at nivå 5 vil tolkes i CSS-koden som:
+
+```css
+#article #header .author .img .description {
+  ...
+}
+```
+
+Som da vil si at den prosesseres 5 ganger før de tiltenkte elementene er valgt. Nå vil ikke ow4 generere særlig mye trafikk, og innholdet vil ikke være krevende for en nettleser. Men good practice er alltid en fin ting.
+
+Skriv heller:
+
+```css
+.author-img-description {
+  ...
+}
+```
+
+ev. prefix den med:
+```css
+.article-author-img-description {
+
+}
+```
+
+En annen ting ved dette er at det vil være mer forståelig for en bruker å se hva et element skal være når den inspiseres i nettleseren. Si du har et blått felt i transaksjonen din i nettbanken. Du ønsker å se hva den gjør. Utvikleren har skrevet koden slik:
+
+```less
+ul#transactions {
+  li {
+    &.blue {
+      color: blue;
+    }
+  }
+}
+```
+
+Når elementet inspiseres vil du få opp 
+
+```css
+li.blue { color: blue; }
+```
+
+og du må gå bakover i treet for å finne ut at det er:
+
+```css
+ul#transactions li.blue { color: blue; }
+```
+
+Men du blir egentlig ikke noe klokere. Hva om den ble skrevet som dette:
+
+```css
+.not-paid {
+  color: blue;
+}
+```
+
+Når den inspiseres så ser du med en gang hva den fargen gjør. Selv om en bruker ikke burde komme dit at han/hun må inspisere kode for å finne ut hva nettsiden prøver å si, så vil du som utvikler havne i samme knipe når du senere blar opp koden og lurer på "hva søren var det den fargen skulle indikere?".
+
+Samtidig. Aldri benytt tomme nøster (her er #gruppe helt tom):
+
+```less
+#gruppe {
+  .regel {
+    font-size: 12px;
+  }
+}
+```
+
+.lag-da-heller-en-beskrivende-klasse {...}
+
+Samt, ID-er trengs __ALDRI__ å nøstes:
+
+```less 
+.klasse1 {
+  #id1 {
+    font-size: 14px;
+  }
+}
+```
+
+
+
+
+---
 
 # Pull requests
 
