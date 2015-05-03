@@ -124,7 +124,9 @@ var ArticleWidget = function ArticleWidget() {
 
     Utils.makeApiRequest({
         url: '',
-        callback = self.render
+        callback: function (err, data) {
+            self.render(err, data);
+        }
     });
 };
 
