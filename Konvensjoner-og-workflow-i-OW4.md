@@ -155,7 +155,12 @@ OW4 benytter seg av LESS for å gjøre stilskrivingen mer oversiktlig for utvikl
 
 ## Nøsting av klasser/regler
 
-Vi ønsker å unngå så mye nøsting som mulig. La nøstingen være et minimum. Vi vil ikke overdrive klassebruk, men ei ønsker vi å overdrive nøsting. La 3 nivåer være en pekepin for maksimum antall nøstede regler.
+Vi ønsker å unngå så mye nøsting som mulig. La nøstingen være et minimum. Vi vil ikke overdrive klassebruk, men ei ønsker vi å overdrive nøsting. 
+
+* la 3 nivåer være en pekepin for maksimum antall nøstede regler
+* bruk beskrivende klasser fremfor nøsting 
+* prefix klasser med kontekst for å unngå kræsj
+
 
 Vi vil derfor ikke skrive noe slikt:
 
