@@ -235,7 +235,7 @@ Men du blir egentlig ikke noe klokere. Hva om den ble skrevet som dette:
 }
 ```
 
-Når den inspiseres så ser du med en gang hva den fargen gjør. Selv om en bruker ikke burde komme dit at han/hun må inspisere kode for å finne ut hva nettsiden prøver å si, så vil du som utvikler havne i samme knipe når du senere blar opp koden og lurer på "hva søren var det den fargen skulle indikere?".
+Når den inspiseres så ser du med en gang hva den fargen gjør. Selv om en bruker aldri skal komme dit at han/hun må inspisere kode for å finne ut hva nettsiden prøver å si, så vil du som utvikler havne i samme knipe når du senere blar opp koden og lurer på "hva søren var det den fargen skulle indikere?".
 
 Samtidig. Aldri benytt tomme nøster (her er #gruppe helt tom):
 
