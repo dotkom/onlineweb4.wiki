@@ -162,7 +162,7 @@ Vi ønsker å unngå så mye nøsting som mulig. La nøstingen være et minimum.
 * prefix klasser med kontekst for å unngå kræsj
 
 
-Vi vil derfor ikke skrive noe slikt:
+Vi vil derfor __ikke__ skrive noe slikt:
 
 ```less
 #article {
