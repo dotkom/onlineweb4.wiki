@@ -145,7 +145,7 @@ new ArticleWidget();
 
 Hold JavaScript-filene rene. Unngå å benytte unødvendig mange closures. Slik koden er strukturert per i dag er det best at hver klasse blir eksponert per klasse. Lokale funksjoner vil uansett være lokale til disse klassene.
 
-Alle JavaScript-filer skal inkluderes i bunn av HTML-dokumentene (med mindre annen funksjonalitet er tiltenkt. Derfor trenger vi heller ikke benytte oss av jQuerys _ready_-funksjon. 
+Alle JavaScript-filer skal inkluderes i bunn av HTML-dokumentene (med mindre annen funksjonalitet er tiltenkt). Derfor trenger vi heller ikke benytte oss av jQuerys _ready_-funksjon. 
 
 
 # Pull requests
