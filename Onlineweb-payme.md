@@ -1,6 +1,6 @@
 # Payme
-Payment system for the online office.  
-User beeps their card. A page with user info and saldo is displayed and allows the user to perform an operation(Select product, Add money, subtract money, undo previous operation)  
+Payment system for the Online office.  
+User beeps their card. A tablet displays a webpage with user info and saldo and allows the user to perform an operation(Select product, Add money, subtract money, undo previous operation)  
 Integration in Onlineweb for adding money using Stripe.
 
 ## Functionality
@@ -10,6 +10,7 @@ Integration in Onlineweb for adding money using Stripe.
 * Buying products
 * Possibility for users to add money using Stripe
 * Adding/Setting RFID (Might have to be done in Onlineweb as it should be authenticated)
+* Notify trikom when supply is running low
 
 ## Objects
 
@@ -19,7 +20,8 @@ Integration in Onlineweb for adding money using Stripe.
 ### Product
 * Name
 * Price
-* In Stock
+* Amount
+* Available (If the product should be displayed to the user)
 * Product Category
 
 ### Transaction
@@ -31,5 +33,34 @@ Integration in Onlineweb for adding money using Stripe.
 ### OnlineUser
 * Add saldo field
 
-# Rest points
+# Backend
+* Add/remove/edit products in the admin panel/dashboard
+* Tab in my profile where the user can see transaction history, saldo and add money to their saldo using Stripe.
+* Rest API
+
+# Front end
+
+## Rest points
+* /payme/products - Gets all avalible products
+* /payme/user - {rfid} - Gets the user with saldo for the rfid
+* /payme/balance - {rfid, amount} - Adds or subtracts the users balance based on the amount.
+* /payme/buy - {rfid, product_id } - Subtracts the products price from the user, subtracts the products amounts.
+* /payme/undo - { rfid } - Undoes the previous transaction for the user.
+
+## Design
+TODO
+
+## Hardware
+* Tablet - Android preferred
+* USB hub thingy with charging
+* Wired network thingy
+
+# TODO
+* Design
+* Security
+  * Secure the rest end point (token, white list MAC/IP, certificate or something similar)
+  * Restrict the tablet to a webpage.
+
+# Other things?
+* Reporting system for trikom when they are running out of for instance cups or forks or something similar.
 * 
