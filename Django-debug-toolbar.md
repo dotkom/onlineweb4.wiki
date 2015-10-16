@@ -14,4 +14,4 @@ INSTALLED_APPS += (
 ```
 If you're in Vagrant add `INTERNAL_IPS = ('127.0.0.1', '10.0.2.2',)` 
 
-Så lenge `DEBUG = True` vil du ha en 
+As long as `DEBUG = True` you'll have a very nifty toolbar with a lot of additional info when browsing your dev site. 
