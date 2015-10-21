@@ -48,7 +48,30 @@ Integration in Onlineweb for adding money using Stripe.
 * /payme/undo - { rfid } - Undoes the previous transaction for the user.
 
 ## Design
-TODO
+
+### Views
+* Front page
+  * Beep card message
+* User beeps unknown card
+  * Rfid unknown - authenticate with user
+  * Inform the user that the rfid is connect to the onlineuser (events etc)
+  * Cancel button
+* Users beeps known card
+  * Name and saldo
+  * items - select multiple (name, price, description)
+  * History (Low pri)
+  * Display total price
+  * Add cash
+  * Remove cash
+  * Buy
+  * Cancel
+* User buys
+  * New saldo
+  * Price
+  * Bought items
+  * Undo button
+  * Finish button (Exit screen automatically after x seconds)
+  
 
 ## Hardware
 * Tablet - Android preferred
