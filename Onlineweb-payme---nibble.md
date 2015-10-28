@@ -20,6 +20,7 @@ Integration in Onlineweb for adding money using Stripe.
 ### Product
 * Name
 * Price
+* Description
 * Amount
 * Available (If the product should be displayed to the user)
 * Product Category
