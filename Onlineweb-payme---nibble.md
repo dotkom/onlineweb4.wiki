@@ -51,6 +51,7 @@ Integration in Onlineweb for adding money using Stripe.
 ## Design
 
 ### Views
+[Bilder til papir mockup](http://imgur.com/a/Bw3Il)
 * Front page
   * Beep card message
 * User beeps unknown card
