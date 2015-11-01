@@ -1,6 +1,6 @@
 onlineweb4/
 * [[apps/|onlineweb-apps]]  
- * [[api/|onlineweb-apps-api]]  
+ * [[api/|onlineweb-api]]  
  * [[article/|onlineweb-apps-article]]
  * [[authentication/|onlineweb-apps-authentication]]
  * [[autoconfig/|onlineweb-apps-autoconfig]]
