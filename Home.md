@@ -3,6 +3,7 @@ Welcome to the onlineweb4 wiki!
 ## Utvikling
 
 * Oppsett av utviklingsmiljø
+ * [Docker](https://github.com/dotKom/onlineweb4/wiki/Docker)
  * [[Vagrant (VM)|Vagrant-(VM)]]
  * [[Manual install|Setting-up-your-dev-environment]]
 * Konfigurering av utviklerverktøy
