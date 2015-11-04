@@ -88,6 +88,8 @@ Either:
 * http://www.prisjakt.no/product.php?p=2225511
 * http://www.prisjakt.no/product.php?p=674373
 
+* tablet-pc with removable keyboard (2800kr)
+* https://www.komplett.no/product/853960/pc-nettbrett/brbar-pc/2-i-1-pc/asus-t100ha-101-hd#
 
 
 # TODO
