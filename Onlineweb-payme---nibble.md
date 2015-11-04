@@ -43,10 +43,10 @@ Integration in Onlineweb for adding money using Stripe.
 
 ## Rest points
 * /api/v1/inventory/ - {"pk", "name", "price", "description"}
-* /api/v1/usersaldo?rfid=[RFID] - {"pk", "first_name", "last_name", "saldo" }
+* /api/v1/usersaldo - POST{"user":[rfid]} RETURN{"pk", "first_name", "last_name", "saldo"}
 * /api/v1/transactions/ - POST{"user": [pk], "amount": [amount]} - Adds or subtracts the users balance based on the amount.
-* /payme/buy - {rfid, product_id } - Subtracts the products price from the user, subtracts the products amounts.
-* /payme/undo - { rfid } - Undoes the previous transaction for the user.
+* /payme/buy - POST{"user":[rfid], "product_id" } - Subtracts the products price from the user, subtracts the products amounts.
+* /payme/undo - POST{"user":[rfid] } - Undoes the previous transaction for the user.
 
 ## Design
 
