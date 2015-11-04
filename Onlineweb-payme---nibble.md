@@ -76,9 +76,17 @@ Integration in Onlineweb for adding money using Stripe.
   
 
 ## Hardware
-* Tablet - Android preferred
-* USB hub thingy with charging
-* Wired network thingy
+Either:
+* Ultrabook with touch screen and rotatable screen (3000-4000kr)
+http://www.prisjakt.no/product.php?p=2888168
+http://www.prisjakt.no/product.php?p=3105333
+http://www.prisjakt.no/product.php?p=3210393
+http://www.prisjakt.no/product.php?p=3263878
+
+* Touchscreen connected to pc (2000kr)
+http://www.prisjakt.no/product.php?p=2639176
+http://www.prisjakt.no/product.php?p=2225511
+http://www.prisjakt.no/product.php?p=674373
 
 # TODO
 * Design
