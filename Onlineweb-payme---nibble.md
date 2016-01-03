@@ -1,4 +1,4 @@
-# Payme
+# Nibble / Payme
 Payment system for the Online office.  
 User beeps their card. A tablet displays a webpage with user info and saldo and allows the user to perform an operation(Select product, Add money, subtract money, undo previous operation)  
 Integration in Onlineweb for adding money using Stripe.
