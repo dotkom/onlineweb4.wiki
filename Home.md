@@ -1,5 +1,7 @@
 Welcome to the onlineweb4 wiki!
 
+[Mac OS X hax](https://github.com/dotKom/onlineweb4/wiki/macosxhax)
+
 ## Utvikling
 
 * Oppsett av utviklingsmiljø
