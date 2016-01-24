@@ -147,6 +147,26 @@ $.ajax({
 ```
 Values reducing the saldo to less than zero will return a 406_NOT_ACCEPTABLE
 
+### Buying
+```javascript
+var json= '{"user": 1, "orders": [{"object_id": 2, "quantity": 1}, {"object_id": 1, "quantity": 1}]}'
+
+var buy = function(){
+$.ajax({
+    url: "http://localhost:8001/api/v1/orderline/",
+    type: 'POST',
+    contentType:"application/json",
+    beforeSend: function (xhr) {
+        xhr.setRequestHeader('Authorization', 'Bearer ' + access_token);
+    },
+    data: jsonString2,
+    success: function (data) { console.log(data)},
+    error: function (msg) { console.log(msg)},
+    });
+}
+```
+If the order is more expensive than the users saldo a 406_NOT_ACCEPTABLE will be returned.
+
 * /api/v1/inventory/ - {"pk", "name", "price", "description"}
 * /api/v1/usersaldo/?rfid=[rfid] RETURN{"pk", "first_name", "last_name", "saldo"}
 * /api/v1/transactions/ - POST{"user": [pk], "amount": [amount]} - Adds or subtracts the users balance based on the amount.
