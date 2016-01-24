@@ -41,7 +41,112 @@ Integration in Onlineweb for adding money using Stripe.
 
 # Front end
 
-## Rest points
+## Rest endpoints
+
+### Authentication
+Use the client_id and client_secret to get an access_token that lasts for 1 hour.
+```javascript
+var getToken = function(){
+	$.ajax({
+	type: "POST",
+	headers: {
+	 "Content-Type": "application/x-www-form-urlencoded",
+	 },
+	url: "http://localhost:8001/sso/o/token/",
+	data: {
+		"grant_type":"client_credentials",
+		"client_id":"24Qy0p75pY4usMHKPQdJJYYoO9zigEU1RkCTibZU",
+		"client_secret":"BVarpTofBtIqiO0QJksgbueHx3tERuGCgxJRs8i2zABPDLVzrEp2tY7lv5jD0Zk8jKqR3oeKhi5N5gN2lNlITjBkizZSNgeSlqETwyhCFSnTYVLpacLFka4gyu9HdCjd",
+	},
+	dataType: "json",
+	success: function(data) {
+			console.log(data.access_token);
+	},
+	error: function(msg) {
+	 console.log(msg);
+	}  
+	});
+}
+```
+This token will be used to perform actions on the other endpoints.  
+If a call returns 401 UNAUTHORIZED a new access_token is needed.
+
+### User info
+A users RFID can be used to retrieve the users ID, name and saldo.
+
+```javascript
+var getUserSaldo = function(rfid){
+	$.ajax({
+	url: "http://localhost:8001/api/v1/usersaldo/?format=json&rfid=" + rfid,
+	type: 'GET',
+	beforeSend: function (xhr) {
+	    xhr.setRequestHeader('Authorization', 'Bearer <access_token>');
+	},
+	data: {},
+	success: function (data) { console.log(data.results)},
+	error: function (msg) { console.log(msg)},
+	});
+}
+```
+
+returns:
+```
+{"pk", "first_name", "last_name", "saldo"}
+```
+If the RFID does not exists an emtpy list is returned.
+
+### New RFID
+If the RFID is new it can be connected to a user using user credentials.  
+Note! This will replace old RFIDs connected to the user.
+
+```javascript
+var setRFID = function(username, password, rfid){
+$.ajax({
+	url: "http://localhost:8001/shop/rfid/",
+	type: 'POST',
+	beforeSend: function (xhr) {
+	    xhr.setRequestHeader('Authorization', 'Bearer ' + access_token);
+	},
+	data: {
+		'username': username,
+		'password': password,
+		'rfid': rfid,
+	},
+	success: function (data) { console.log(data)},
+	error: function (msg) { console.log(msg)},
+	});
+}
+```
+Returns 200_OK on success and 409_CONFLICT on invalid user credentials.
+
+### Getting item information
+Returns a list of items that are on sale.
+`http://localhost:8001/api/v1/inventory/?format=json`
+Returns
+`{"pk", "name", "price", "description"}`
+
+### Adding or subtracting from the users saldo
+The userId received from userinformation as PK.  
+Positive amount for adding currency to the saldo, negative to decrease saldo.
+```javascript
+var transaction = function(userId, amount){
+$.ajax({
+	url: "http://localhost:8001/api/v1/transactions/",
+	type: 'POST',
+	beforeSend: function (xhr) {
+	    xhr.setRequestHeader('Authorization', 'Bearer ' + access_token);
+	},
+	data: {
+		'user': userId,
+		'amount': amount,
+	},
+	success: function (data) { console.log(data)},
+	error: function () { console.log("error")},
+	});
+}
+```
+Values reducing the saldo to less than zero will return a 406_NOT_ACCEPTABLE
+
 * /api/v1/inventory/ - {"pk", "name", "price", "description"}
 * /api/v1/usersaldo/?rfid=[rfid] RETURN{"pk", "first_name", "last_name", "saldo"}
 * /api/v1/transactions/ - POST{"user": [pk], "amount": [amount]} - Adds or subtracts the users balance based on the amount.
