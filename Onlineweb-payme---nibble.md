@@ -159,7 +159,7 @@ $.ajax({
     beforeSend: function (xhr) {
         xhr.setRequestHeader('Authorization', 'Bearer ' + access_token);
     },
-    data: jsonString2,
+    data: json,
     success: function (data) { console.log(data)},
     error: function (msg) { console.log(msg)},
     });
