@@ -39,9 +39,23 @@ Integration in Onlineweb for adding money using Stripe.
 * Tab in my profile where the user can see transaction history, saldo and add money to their saldo using Stripe.
 * Rest API
 
-# Front end
+# Rest endpoints
 
-## Rest endpoints
+## Overview
+
+```
+Get inventory - /api/v1/inventory/ - {"pk", "name", "price", "description"}
+Get user information - /api/v1/usersaldo/?rfid=<rfid> - {"pk", "first_name", "last_name", "saldo"}
+Add or subtract from saldo - /api/v1/transactions/ - POST{"user": [pk], "amount": <amount>}
+Buy - /api/v1/orderline/ - POST{"user":<user_id>, "orders":[{"object_id": id, "quantity": 2}]}
+Set RFID - /api/v1/rfid/ - POST{"username", "password", "rfid"}
+Get access token - /api/v1/auth/ - POST{"grant_type", "client_id", "client_secret"}
+```
+
+TODO
+* /payme/undo - POST{"user":<rfid> } - Undoes the previous transaction for the user.
+
+## Examples
 
 ### Authentication
 Use the client_id and client_secret to get an access_token that lasts for 1 hour.
@@ -52,7 +66,7 @@ var getToken = function(){
 	headers: {
 	 "Content-Type": "application/x-www-form-urlencoded",
 	 },
-	url: "http://localhost:8001/sso/o/token/",
+	url: "http://localhost:8001/api/v1/auth",
 	data: {
 		"grant_type":"client_credentials",
 		"client_id":"24Qy0p75pY4usMHKPQdJJYYoO9zigEU1RkCTibZU",
@@ -102,7 +116,7 @@ Note! This will replace old RFIDs connected to the user.
 ```javascript
 var setRFID = function(username, password, rfid){
 $.ajax({
-	url: "http://localhost:8001/shop/rfid/",
+	url: "http://localhost:8001/api/rfid/",
 	type: 'POST',
 	beforeSend: function (xhr) {
 	    xhr.setRequestHeader('Authorization', 'Bearer ' + access_token);
@@ -166,14 +180,6 @@ $.ajax({
 }
 ```
 If the order is more expensive than the users saldo a 406_NOT_ACCEPTABLE will be returned.
-
-* /api/v1/inventory/ - {"pk", "name", "price", "description"}
-* /api/v1/usersaldo/?rfid=[rfid] RETURN{"pk", "first_name", "last_name", "saldo"}
-* /api/v1/transactions/ - POST{"user": [pk], "amount": [amount]} - Adds or subtracts the users balance based on the amount.
-* /api/v1/orderline/ - POST{"user":user_id, "orders":[{"object_id": id, "quantity": 2}]} //By things. object_id= item_id
-
-
-* /payme/undo - POST{"user":[rfid] } - Undoes the previous transaction for the user.
 
 ## Design
 
