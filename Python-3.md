@@ -22,6 +22,8 @@ Update pip packages in vagrant:
 workon onlineweb
 cd /vagrant
 pip install -r requirements.txt
+# Delete old .pyc files
+find . -name '*.pyc' -delete
 ```
 
 Update onlineweb4/settings/local.py:
