@@ -1,0 +1,25 @@
+We're migrating to Python 3 as of March 2016.
+
+To upgrade to Python 3 do the following.
+
+Install Python 3 packages:
+
+```bash
+sudo apt-get install python3 python3-dev
+```
+
+Recreate virtualenv:
+
+```bash
+rmvirtualenv onlineweb # delete python 3 env
+mkvirtualenv onlineweb -p /usr/bin/python3
+```
+
+
+Update pip packages in vagrant:
+
+```bash
+workon onlineweb
+cd /vagrant
+pip install -r requirements.txt
+```
