@@ -11,7 +11,7 @@ sudo apt-get install python3 python3-dev
 Recreate virtualenv:
 
 ```bash
-rmvirtualenv onlineweb # delete python 3 env
+mv ~/.virtualenvs/onlineweb ~/.virtualenvs/onlineweb_2 # rename virtualenv
 mkvirtualenv onlineweb -p /usr/bin/python3
 ```
 
