@@ -8,6 +8,7 @@ Welcome to the onlineweb4 wiki!
  * [Docker](https://github.com/dotKom/onlineweb4/wiki/Docker)
  * [[Vagrant (VM)|Vagrant-(VM)]]
  * [[Manual install|Setting-up-your-dev-environment]]
+ * [[Upgrade to Python 3|Python-3]]
 * Konfigurering av utviklerverktøy
  * [[PyCharm med remote interpreter i Vagrant|PyCharm-and-Vagrant]]
 * [[Konvensjoner and Workflow|Konvensjoner-og-workflow-i-OW4]]
