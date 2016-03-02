@@ -23,3 +23,7 @@ workon onlineweb
 cd /vagrant
 pip install -r requirements.txt
 ```
+
+Update onlineweb4/settings/local.py:
+
+Change `from base import PROJECT_ROOT_DIRECTORY` to `from .base import PROJECT_ROOT_DIRECTORY`
