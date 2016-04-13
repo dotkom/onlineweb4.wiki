@@ -137,7 +137,36 @@ Returns 200_OK on success and 409_CONFLICT on invalid user credentials.
 Returns a list of items that are on sale.
 `http://localhost:8001/api/v1/inventory/?format=json`
 Returns
-`{"pk", "name", "price", "description"}`
+```
+{
+        "pk": 2,
+        "name": "Cola",
+        "price": 30,
+        "description": "0.5l",
+        "image": {
+            "id": 1,
+            "name": "øl",
+            "timestamp": "2016-01-27T19:20:59.370101Z",
+            "description": "sdfghjk",
+            "thumb": "/media/images/responsive/thumbnails/1eee7777-7972-457f-8228-5fccd574d51b.jpeg",
+            "original": "/media/images/responsive/1eee7777-7972-457f-8228-5fccd574d51b.jpeg",
+            "wide": "/media/images/responsive/wide/1eee7777-7972-457f-8228-5fccd574d51b.jpeg",
+            "lg": "/media/images/responsive/lg/1eee7777-7972-457f-8228-5fccd574d51b.jpeg",
+            "md": "/media/images/responsive/md/1eee7777-7972-457f-8228-5fccd574d51b.jpeg",
+            "sm": "/media/images/responsive/sm/1eee7777-7972-457f-8228-5fccd574d51b.jpeg",
+            "xs": "/media/images/responsive/xs/1eee7777-7972-457f-8228-5fccd574d51b.jpeg",
+            "tags": [
+                "øl"
+            ],
+            "photographer": ""
+        },
+        "category": {
+            "pk": 1,
+            "name": "Sjokolade4"
+        }
+}
+```
+Note: image, description and category can be null
 
 ### Adding or subtracting from the users saldo
 The userId received from userinformation as PK.  
