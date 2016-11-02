@@ -1,0 +1,1 @@
+bygg et tårn, så kommer ikke motstanderen forbi. Da vinner man. Guaranteed. 
