@@ -60,7 +60,7 @@ First make sure that the previously mentioned `git config --global core.autocrlf
 
 #### Create a virtual environment for the project
 
-`mkvirtualenv onlineweb4`
+`mkvirtualenv -p $(which python3) onlineweb4`
 
 #### Installing required python packages for OnlineWeb4
 
